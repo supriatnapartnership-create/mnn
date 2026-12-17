@@ -1,0 +1,47 @@
+# Dependencies and generated Next.js output
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+/next-env.d.ts
+*.tsbuildinfo
+
+# Secrets: commit the empty configuration template only
+.env*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local data, uploads, database files and backups
+/.local/
+/supabase/.temp/
+/supabase/.branches/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.dump
+*.sql.bak
+
+# Logs and test artifacts
+*.log
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~

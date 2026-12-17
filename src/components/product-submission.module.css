@@ -1,0 +1,51 @@
+.page { padding-bottom: 75px; }
+.intro { display: grid; grid-template-columns: 1.4fr .8fr; gap: 80px; align-items: end; padding-block: 60px 47px; }
+.eyebrow { color: var(--ribbon-deep); font-size: 12px; margin-bottom: 16px; }
+.intro h1 { font-family: var(--font-display), sans-serif; color: var(--cobalt-deep); font-size: clamp(37px, 4.6vw, 66px); letter-spacing: -.05em; font-weight: 600; max-width: 13ch; }
+.intro > div > p:last-child { color: var(--muted); font-size: 14px; max-width: 58ch; margin-top: 23px; line-height: 1.85; }
+.steps { list-style: decimal-leading-zero; padding-left: 27px; margin: 0; display: grid; gap: 12px; color: var(--muted); font-size: 12px; }
+.steps li { padding-left: 9px; }
+.steps li::marker { color: var(--ribbon-deep); font-weight: 700; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, .85fr); gap: 55px; align-items: start; }
+.form { min-width: 0; }
+.fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.formSection { padding: 30px; background: #fff; border: 1px solid var(--line); margin-bottom: 20px; border-radius: 16px; display: grid; gap: 20px; }
+.formSection h2 { font-family: var(--font-display), sans-serif; font-size: 25px; color: var(--cobalt-deep); font-weight: 600; letter-spacing: -.025em; }
+.formSection > p { color: var(--muted); font-size: 12px; line-height: 1.8; margin-top: -9px; }
+.row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.formSection :global(.field) { min-width: 0; }
+.formSection :global(.field small) { display: block; text-align: right; font-size: 10px; color: var(--muted); }
+.needs { display: grid; gap: 12px; font-size: 12px; }
+.needs > span { font-weight: 600; }
+.needs > div { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.needs label { display: inline-flex; align-items: center; gap: 7px; }
+.checkbox { display: flex; gap: 11px; align-items: flex-start; font-size: 12px; line-height: 1.8; }
+.checkbox input { flex-shrink: 0; width: 16px; height: 16px; margin-top: 3px; }
+.formSection input[type="checkbox"] { accent-color: var(--cobalt); }
+.photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.photos:empty { display: none; }
+.photos > div { aspect-ratio: 1; position: relative; overflow: hidden; border-radius: 8px; background: var(--bg-soft); }
+.photos img { width: 100%; height: 100%; object-fit: cover; }
+.photos button { position: absolute; top: 5px; right: 5px; border: 0; width: 29px; height: 29px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+.photos > div > span { position: absolute; bottom: 5px; left: 5px; padding: 2px 6px; font-size: 9px; background: var(--cobalt-deep); color: #fff; border-radius: 4px; }
+.upload { position: relative; display: flex; gap: 12px; align-items: center; justify-content: center; padding: 24px; border: 1px dashed #a5b6d0; background: var(--bg); border-radius: 10px; color: var(--cobalt); font-size: 13px; cursor: pointer; overflow: hidden; }
+.upload input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.upload:focus-within { outline: 3px solid var(--ribbon); outline-offset: 3px; }
+.submit { justify-self: start; min-height: 48px; padding-inline: 25px; }
+.formSection .note { font-size: 11px; margin: 0; max-width: 66ch; }
+.honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.preview { position: sticky; top: 105px; background: var(--bg-soft); padding: 24px; border-radius: 16px; min-width: 0; }
+.previewHeading { display: grid; gap: 5px; margin-bottom: 20px; font-size: 13px; font-weight: 700; }
+.live { font-size: 10px; color: var(--muted); font-weight: 400; }
+.preview > p { font-size: 11px; color: var(--muted); line-height: 1.8; margin-top: 20px; }
+.preview > a { display: inline-flex; gap: 15px; align-items: center; font-size: 11px; font-weight: 600; margin-top: 18px; }
+.preview :global(.product-card-photo) { aspect-ratio: 1; }
+.preview :global(.product-card-bottom) { flex-wrap: wrap; gap: 5px; }
+.success { padding-block: 50px 70px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; scroll-margin-top: 130px; }
+.success > svg { color: var(--green); }
+.success h2 { font-family: var(--font-display), sans-serif; font-size: 35px; letter-spacing: -.03em; }
+.success > p { max-width: 65ch; color: var(--muted); line-height: 1.9; font-size: 14px; }
+.success > strong { background: var(--bg-soft); padding: 13px 20px; letter-spacing: 1px; color: var(--cobalt); border-radius: 8px; }
+.successActions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+@media (max-width: 1120px) { .intro { gap: 35px; } .layout { gap: 26px; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } .formSection { padding: 24px; } .row { grid-template-columns: 1fr; gap: 18px; } .preview { top: 155px; padding: 20px; } }
+@media (max-width: 767px) { .intro { grid-template-columns: 1fr; padding-block: 32px 35px; gap: 26px; } .intro > div > p:last-child { font-size: 12px; margin-top: 20px; } .intro h1 { font-size: 41px; } .steps { font-size: 11px; gap: 8px; } .layout { grid-template-columns: 1fr; gap: 12px; } .formSection { padding: 22px 18px; border-radius: 12px; } .formSection h2 { font-size: 23px; } .preview { position: static; max-width: 100%; } .preview :global(.product-card) { max-width: 360px; margin-inline: auto; } .photos { grid-template-columns: repeat(2, minmax(0,1fr)); } .submit { width: 100%; padding-inline: 15px; } .page { padding-bottom: 45px; } .success h2 { font-size: 29px; } }

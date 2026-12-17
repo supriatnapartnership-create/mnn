@@ -1,0 +1,7 @@
+.section { position: relative; padding-block: 65px; background: var(--bg-soft); }
+.inner { display: grid; grid-template-columns: 1.15fr 1fr; gap: 90px; align-items: center; }
+.inner > div > p:first-child { color: var(--muted); font-size: 12px; }
+.inner h2 { font-family: var(--font-display),sans-serif; font-size: clamp(32px,3.9vw,54px); font-weight: 600; line-height: 1.1; letter-spacing: -.04em; color: var(--cobalt-deep); margin-top: 16px; max-width: 16ch; }
+.action { display: grid; gap: 23px; justify-items: start; }
+.action > p { line-height: 1.9; max-width: 56ch; }
+@media(max-width:767px) { .section { padding-block: 43px; } .inner { grid-template-columns: 1fr; gap: 25px; } .inner h2 { font-size: 35px; } }

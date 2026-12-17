@@ -1,0 +1,27 @@
+.footer { background: var(--lavender); color: var(--cobalt-deep); overflow: clip; margin: 0; }
+.main { display: grid; grid-template-columns: 1.2fr .7fr 1fr; gap: 65px; padding-block: 55px 40px; }
+.identity > p { font-size: 11px; color: var(--muted); margin-top: 18px; max-width: 29ch; line-height: 1.8; }
+.identity > span { display: block; margin-top: 17px; font-size: 10px; color: var(--muted); }
+.navigation { display: grid; align-content: start; justify-items: start; gap: 11px; padding-top: 3px; font-size: 11px; }
+.navigation a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.contact { display: flex; flex-direction: column; gap: 15px; align-items: flex-start; padding-top: 3px; }
+.contact > p { color: var(--muted); font-size: 10px; margin-bottom: 5px; }
+.contact > a { display: inline-flex; align-items: center; gap: 18px; font-size: 11px; overflow-wrap: anywhere; }
+.contact > a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.contact svg { flex-shrink: 0; }
+.signature { font-family: var(--font-display), sans-serif; font-weight: 600; font-size: clamp(88px, 17.4vw, 267px); line-height: 1.02; letter-spacing: -.075em; user-select: none; padding-block: 0 25px; }
+.bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 13px; padding-block: 20px 25px; font-size: 9px; color: var(--muted); }
+.bottom a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1120px) { .main { gap: 35px; grid-template-columns: 1fr .65fr 1fr; } .contact > a { font-size: 10px; gap: 8px; } .signature { font-size: 17.5vw; } }
+@media (max-width: 767px) {
+  .main { grid-template-columns: 1fr 1fr; padding-block: 38px 28px; gap: 30px 15px; }
+  .identity { grid-column: 1 / -1; }
+  .identity > p { max-width: none; margin-top: 14px; }
+  .identity > span { margin-top: 6px; }
+  .navigation { gap: 13px; }
+  .contact { gap: 15px; }
+  .contact > a { font-size: 10px; align-items: flex-start; }
+  .contact > a svg { width: 14px; }
+  .signature { font-size: 17.3vw; padding-block: 10px 10px; }
+  .bottom { flex-direction: column; align-items: flex-start; padding-block: 13px 22px; font-size: 8px; gap: 8px; }
+}
